@@ -32,21 +32,6 @@ Visit [http://localhost:3000](http://localhost:3000).
 | john@example.com    | password123 | Employee |
 | jane@example.com    | password123 | Manager  |
 
----
-
-## Running Tests
-
-```bash
-npm test
-```
-
-Tests cover:
-- **Utility functions** (`lib/utils.ts`) — date formatting, status helpers, `cn`
-- **StatusBadge component** — renders correct label and Tailwind classes per status
-- **Mock data integrity** — validates shape, required fields, and valid enums
-
----
-
 ## Project Structure
 
 ```
