@@ -3,6 +3,7 @@ import Credentials from "next-auth/providers/credentials";
 import { MOCK_USERS } from "@/lib/mock-data";
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
+  trustHost: true, 
   providers: [
     Credentials({
       name: "credentials",
