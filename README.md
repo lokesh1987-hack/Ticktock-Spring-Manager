@@ -6,6 +6,10 @@ A simplified SaaS-style Timesheet Management application built with **Next.js 15
 
 ## Getting Started
 
+### Application Deployed in Netlify
+Deployed [https://ticktocksm.netlify.app/login](https://ticktocksm.netlify.app/login).
+
+
 ### Prerequisites
 - Node.js 18+
 - npm or yarn
@@ -24,6 +28,7 @@ npm run dev
 ```
 
 Visit [http://localhost:3000](http://localhost:3000).
+Deployed [https://ticktocksm.netlify.app/login](https://ticktocksm.netlify.app/login).
 
 ### Demo Credentials
 
